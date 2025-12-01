@@ -1,0 +1,1 @@
+export let agregarInventario = (lista,... nuevoitem) => {return [...lista,...nuevoitem]}
